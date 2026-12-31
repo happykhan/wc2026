@@ -142,9 +142,7 @@ export function Schedule({ matches, ukTvSchedule, prefs, setPrefs, t, onToggleFa
   const [showPastGroups, setShowPastGroups] = useState(
     () => shouldStartPastExpanded(pastGroupStage.length, currentGroups.length, deepLinkPastSection === 'group'),
   );
-  const [showPastKnockout, setShowPastKnockout] = useState(
-    () => shouldStartPastExpanded(pastKnockout.length, currentGroups.length, deepLinkPastSection === 'knockout'),
-  );
+  const [showPastKnockout, setShowPastKnockout] = useState(true);
   const effectiveShowPastGroups = showPastGroups || deepLinkPastSection === 'group';
   const effectiveShowPastKnockout = showPastKnockout || deepLinkPastSection === 'knockout';
 
